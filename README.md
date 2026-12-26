@@ -121,7 +121,7 @@ For issues or questions, please check:
 
 ## 📝 License
 
-This project is for educational and research purposes.
+The code is released under the [MIT License](LICENSE). The license does not cover the dataset, which is for education and research.
 
 ---
 
